@@ -1,0 +1,20 @@
+.vs/
+*.user
+*.suo
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+*.exe
+*.obj
+*.pdb
+*.pch
+*.tlog
+Thumbs.db
+EOF
+
+git add README.md .gitignore
+git commit -m "docs: initialize README.md and .gitignore for C++ WinForms project"
+git push origin main
