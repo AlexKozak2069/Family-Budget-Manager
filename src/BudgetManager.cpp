@@ -14,6 +14,7 @@ bool BudgetManager::removeTransaction(int id) {
     return false;
 }
 
+
 double BudgetManager::calculateBalance() const {
     return getTotalIncome() - getTotalExpense();
 }
